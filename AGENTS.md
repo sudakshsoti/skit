@@ -6,7 +6,7 @@ Per-repo configuration for the `mattpocock/skills` engineering skills (`triage`,
 
 ### Issue tracker
 
-Plane project Skit (`SKIT-<n>`) in workspace `oklch`, via the REST API. See `docs/agents/issue-tracker.md`.
+GitHub Issues on `sudakshsoti/skit`, also on the cross-repo Backlog project. See `docs/agents/issue-tracker.md`.
 
 ### Triage labels
 
