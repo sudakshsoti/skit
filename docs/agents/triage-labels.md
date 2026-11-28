@@ -14,4 +14,4 @@ When a skill mentions a role (e.g. "apply the AFK-ready triage label"), use the 
 
 Edit the "Label in our tracker" column to match whatever vocabulary you actually use.
 
-In Plane, labels are applied by UUID: look them up with `GET $P/labels/` (see `issue-tracker.md`). `bug` and `enhancement` are orthogonal type labels; keep them alongside a triage role. A `wontfix` item closes to the Cancelled state.
+`bug` and `enhancement` are orthogonal type labels; keep them alongside a triage role. A `wontfix` issue is closed as "not planned".
